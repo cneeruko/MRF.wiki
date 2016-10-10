@@ -41,6 +41,27 @@ Objectives for the week
             Pair_potentials: [0.01 0.5;
                                0.5 0.6]
             Obtain Node potentials from the observation
-            
-            
 
+10/03/2016 - 10/10/2016:
+
+Reformulation of the Problem: 
+
+
+Scenario : Two objects A and B in the scene
+Goal: Obtain best combination of bounding boxes
+States : [All possible available bounding boxes of object A and object B]
+Nodes: xA and xB
+Node Potentials -- Needs use of domain knowledge to assign each node to each state with some probability  
+Pair_potentials --  Using physics simulation / something nice
+
+Also pose information of the bounding boxes
+
+Do not have to treat like chicken-egg problem.
+Can do serially.
+Obtain scene graph from the pose information of best obtained combination of bounding boxes.
+
+
+
+
+            
+            
