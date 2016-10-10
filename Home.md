@@ -49,10 +49,14 @@ Reformulation of the Problem:
 
 Scenario : Two objects A and B in the scene
 Goal: Obtain best combination of bounding boxes
-States : [All possible available bounding boxes of object A and object B]
-Nodes: xA and xB
-Node Potentials -- Needs use of domain knowledge to assign each node to each state with some probability  
-Pair_potentials --  Using physics simulation / something nice
+
+    States : [All possible available bounding boxes of object A and object B]
+
+    Nodes: xA and xB
+
+    Node Potentials -- Needs use of domain knowledge to assign each node to each state with some probability 
+ 
+    Pair_potentials --  Using physics simulation / something nice
 
 Also pose information of the bounding boxes
 
