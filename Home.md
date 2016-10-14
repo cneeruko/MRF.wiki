@@ -64,6 +64,8 @@ Do not have to treat like chicken-egg problem.
 Can do serially.
 Obtain scene graph from the pose information of best obtained combination of bounding boxes.
 
+Idea 1: Represent the bounding boxes as nodes in a graph (Fully connected) and get scores. try to find a minimum spanning tree or maximum spanning tree.
+
 
 
 
