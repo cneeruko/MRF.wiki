@@ -54,7 +54,7 @@ Goal: Obtain best combination of bounding boxes
 
     Nodes: xA and xB
 
-    Node Potentials -- Needs use of domain knowledge to assign each node to each state with some probability 
+    Node Potentials -- Correction: Uniform node potentials.  %Needs use of domain knowledge to assign each node to each state with some probability 
  
     Pair_potentials --  Using physics simulation / something nice
 
