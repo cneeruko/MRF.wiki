@@ -76,15 +76,15 @@ Idea 1: Represent the bounding boxes as nodes in a graph (Fully connected) and g
 
 * 10/31/2016 
 
-   1: Implemented the conditions and tried working out the scene estimation.
+   1) Implemented the conditions and tried working out the scene estimation.
 
-   2: Changed the conditions to those suggested by chad.
+   2) Changed the conditions to those suggested by chad.
 
-   3: I am able to get the ground truth bounding box from among the possible state space. But I do think, the  
- 
-      function defining the potentials is not robust.
+   3) I am able to get the ground truth bounding box from among the possible state space. 
 
-   4: check out the matlab tutorial on the implementation
+      But I do think, the function defining the potentials is not robust.
+
+   4) check out the matlab tutorial on the implementation
 
 
 
