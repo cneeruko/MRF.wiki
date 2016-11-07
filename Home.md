@@ -94,6 +94,10 @@ Idea 1: Represent the bounding boxes as nodes in a graph (Fully connected) and g
 
    3) Added CRF content to MRF ppt - Differences and tradeoffs
 
+New update:
+
+I am trying to write something nice.
+
 
 
 
