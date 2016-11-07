@@ -86,6 +86,11 @@ Idea 1: Represent the bounding boxes as nodes in a graph (Fully connected) and g
 
    4) check out the matlab tutorial on the implementation
 
+** 11/07/2016
+
+   1) System working for 3 bounding boxes
+   2) System working for random system of three bounding boxes.
+
 
 
 
