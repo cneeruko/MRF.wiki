@@ -28,12 +28,12 @@ Objectives for the week
             In Loose-limb model, the expected structure is known. Here we do not know the structure.
             a) For obtaining best combination of bounding boxes, we need knowledge of the structure(scene    
                graph)
-            b) For obtaining scene graph, we need best combination of bounding boxes as prior
+            b) For obtaining scene graph, we need the best combination of bounding boxes as prior
             Chicken-and-egg Problem
 
     Step 3: Use physics simulations to eliminate few combinations and bolster others
 
-    step 4: Assuming we already have a best combination of bounding boxes, 
+    step 4: Assuming we already have the best combination of bounding boxes, 
             Define the problem of obtaining scene graph to fit the model: Only 2 objects in the scene
             Nodes: Each bounding box
             states :[Non-leaf node;
@@ -58,11 +58,11 @@ Goal: Obtain best combination of bounding boxes
  
     Pair_potentials --  Using physics simulation / something nice
 
-Also pose information of the bounding boxes
+Also, pose information of the bounding boxes
 
 Do not have to treat like chicken-egg problem.
 Can do serially.
-Obtain scene graph from the pose information of best obtained combination of bounding boxes.
+Obtain scene graph from the pose information of best-obtained combination of bounding boxes.
 
 Idea 1: Represent the bounding boxes as nodes in a graph (Fully connected) and get scores. try to find a minimum spanning tree or maximum spanning tree.
 
@@ -84,19 +84,26 @@ Idea 1: Represent the bounding boxes as nodes in a graph (Fully connected) and g
 
       But I do think, the function defining the potentials is not robust.
 
-   4) check out the matlab tutorial on the implementation
+   4) check out the Matlab tutorial on the implementation
 
 # ** 11/07/2016 **
 
    1) System working for 3 bounding boxes
 
-   2) System working for random system of three bounding boxes.
+   2) System working for a random system of three bounding boxes.
 
    3) Added CRF content to MRF ppt - Differences and tradeoffs
 
 New update:
+
+** 12/12/2016 **
     
-    Do documentation
+    Chad Proposes - not to use the 2D bounding boxes
+    But to use the heat map directly to get the unary and do partial filter fitting to get the binary potentials  
+    of the potential bounding boxes.
+ 
+    Zhen can do particle filter fitting of the object inside the bounding box.
+    Talk with Zheming about the functionality of the neural net.
 
 
 
